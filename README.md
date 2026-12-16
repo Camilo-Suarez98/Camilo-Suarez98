@@ -4,15 +4,15 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=24&center=true&vCenter=true&width=600&height=80&lines=Frontend+Developer;Always+Learning+New+Things">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=24&center=true&vCenter=true&width=600&height=80&lines=Software+Developer;Always+Learning+New+Things">
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- Frontend Developer specialize in building scalable, user-centric web that merge precision engineering with modern aesthetics.
-- +3 years of hands-on experience building web applications
+- Software Developer with focus in Frontend, specialize in building scalable, user-centric web that merge precision engineering with modern aesthetics.
+- +4 years of hands-on experience building web applications
 - Passionate about clean UI, performance, and modern JavaScript ecosystems
 - Constantly learning and improving my skills
 - 🌐 Personal website: [camilo-suarez-dev.vercel.app](https://camilo-suarez-dev.vercel.app/)
@@ -34,6 +34,10 @@
 - Redux, Redux Toolkit
 - Go High Level (GHL)
 - Webflow
+- Node.js
+- Express
+- PostgreSQL
+- MongoDB
 
 ### **Tools & Platforms**
 - Git & GitHub
